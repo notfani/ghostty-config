@@ -1,5 +1,5 @@
-theme = "Rose Pine Moon"
-font-family = "mononoki"
+theme = "Cyberpunk Scarlet Protocol"
+font-family = "Lantinghei TC Demibold"
 font-size = 15
 window-padding-x = 10
 window-padding-y = 10
@@ -8,7 +8,7 @@ cursor-style = block
 window-padding-balance = true
 
 background-opacity = 0.9
-background-blur = 90
+background-blur = 99
 
 # maximize = true
 
